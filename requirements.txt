@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+qdrant-client
+sentence-transformers
+torch
+transformers
+python-dotenv
+requests
+pydantic
+markdown
+tqdm

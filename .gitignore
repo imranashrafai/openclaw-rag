@@ -1,0 +1,105 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# =========================
+# Virtual Environments
+# =========================
+.venv/
+venv/
+env/
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Databases / Storage
+# =========================
+data/
+storage/
+qdrant_storage/
+qdrant_snapshots/
+
+# Redis
+dump.rdb
+appendonly.aof
+
+# =========================
+# Local Databases
+# =========================
+*.db
+*.sqlite
+*.sqlite3
+
+# =========================
+# Caches
+# =========================
+.cache/
+.pytest_cache/
+.mypy_cache/
+ruff_cache/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Temporary / Outputs
+# =========================
+tmp/
+temp/
+*.tmp
+outputs/
+artifacts/
+
+# =========================
+# Secrets
+# =========================
+secrets/
+credentials/
+service-account*.json
+*.pem
+*.key
+
+
+.codex
+.agents
+
+# =========================
+# Docker
+# =========================
+docker-data/
