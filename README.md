@@ -302,4 +302,4 @@ MIT License
 
 ## Author
 
-**OpenClaw RAG System** — Production Research Prototype for Hybrid Retrieval-Augmented Generation
+**Imran Ashraf**
